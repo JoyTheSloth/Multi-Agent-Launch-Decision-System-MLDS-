@@ -89,6 +89,17 @@ npm run dev
 
 ---
 
+## ✅ Functional Dashboard Sections
+
+The React UI has been optimized to focus strictly on the multi-agent assessment requirements. The following sections are fully wired and functional:
+- **🖥️ Command Center (`/`)**: Displays the most recent decision out of the simulation (Proceed/Pause), backed by the generated Risk Register and Action Plan.
+- **📜 Agent Logs (`/logs`)**: The core interactive view. Contains the **"Run Simulation"** execution button, visualizes the step-by-step agent pipeline, and displays the full chronological trace of agent reasoning and programmatic tool triggers.
+- **⚠️ Risk Analysis (`/risk`)**: Aggregates the 7-day telemetry metrics into visual cards (using historical baseline vs mock current values).
+
+*(Note: Unused sidebar links like "Market Pulse" or "Settings" were deliberately removed to keep the codebase lean and assessment-focused).*
+
+---
+
 ## 📁 Key File Structure
 
 - `backend/war_room.py` ➔ Core engine and entry point for the text simulation.
