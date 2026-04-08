@@ -1,0 +1,5 @@
+groq==0.4.2
+rich==13.7.1
+python-dotenv==1.0.1
+fastapi==0.110.0
+uvicorn==0.29.0

@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-on-surface-variant: #acabaa;
+  --color-on-error: #490106;
+  --color-secondary-container: #3c3b3b;
+  --color-secondary-dim: #9f9d9d;
+  --color-on-primary-fixed-variant: #5a5c5c;
+  --color-primary-fixed: #e2e2e2;
+  --color-error: #ee7d77;
+  --color-primary: #c6c6c7;
+  --color-primary-dim: #b8b9b9;
+  --color-surface-container-low: #131313;
+  --color-surface-variant: #252626;
+  --color-outline: #767575;
+  --color-on-primary-container: #d0d0d0;
+  --color-tertiary-dim: #699cff;
+  --color-inverse-primary: #5e5f5f;
+  --color-surface-container: #191a1a;
+  --color-inverse-on-surface: #565554;
+  --color-on-secondary-fixed: #3f3f3f;
+  --color-on-secondary: #202020;
+  --color-surface: #0e0e0e;
+  --color-on-tertiary-container: #000311;
+  --color-on-error-container: #ff9993;
+  --color-on-background: #e7e5e4;
+  --color-tertiary-container: #4388fd;
+  --color-on-tertiary-fixed: #000000;
+  --color-error-dim: #bb5551;
+  --color-inverse-surface: #fcf8f8;
+  --color-tertiary-fixed: #4388fd;
+  --color-error-container: #7f2927;
+  --color-surface-container-lowest: #000000;
+  --color-surface-container-highest: #252626;
+  --color-on-secondary-container: #c1bfbe;
+  --color-on-primary-fixed: #3e4040;
+  --color-outline-variant: #484848;
+  --color-surface-container-high: #1f2020;
+  --color-tertiary: #699cff;
+  --color-primary-container: #454747;
+  --color-primary-fixed-dim: #d4d4d4;
+  --color-surface-dim: #0e0e0e;
+  --color-secondary: #9f9d9d;
+  --color-on-tertiary-fixed-variant: #001435;
+  --color-on-surface: #e7e5e4;
+  --color-background: #0e0e0e;
+  --color-on-primary: #3f4041;
+  --color-on-secondary-fixed-variant: #5c5b5b;
+  --color-surface-bright: #2c2c2c;
+  --color-tertiary-fixed-dim: #317bef;
+  --color-secondary-fixed-dim: #d6d4d3;
+  --color-on-tertiary: #001e4a;
+  --color-secondary-fixed: #e4e2e1;
+  --color-surface-tint: #c6c6c7;
+
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans selection:bg-tertiary/30;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #484848;
+  border-radius: 10px;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.grid-bg {
+  background-image: radial-gradient(circle at 1px 1px, #1f2020 1px, transparent 0);
+  background-size: 24px 24px;
+}
+.glass-panel {
+  background: rgba(37, 38, 38, 0.7);
+  backdrop-filter: blur(20px);
+}
+.risk-gradient-red {
+  background: radial-gradient(circle at center, #ee7d77 0%, transparent 70%);
+}
+

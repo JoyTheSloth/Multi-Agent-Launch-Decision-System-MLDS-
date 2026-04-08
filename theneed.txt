@@ -1,0 +1,189 @@
+Here are the **exact, specific requirements** they’re asking for in **Assessment 1**, distilled directly from the brief  — this is your **checklist to get selected**:
+
+---
+
+# 🎯 1. Multi-Agent System (CORE REQUIREMENT)
+
+You MUST implement:
+
+### Required agents:
+
+* Product Manager Agent
+* Data Analyst Agent
+* Marketing/Comms Agent
+* Risk/Critic Agent
+
+### Also required:
+
+* ✅ **Coordinator / Orchestrator**
+* ✅ Clear **separation of responsibilities**
+* ✅ Defined **workflow (who runs first → next → etc.)**
+
+👉 They want to see **system design**, not random scripts.
+
+---
+
+# 📊 2. Input Data (YOU CREATE)
+
+### A) Metrics (Time Series: 7–14 days)
+
+Include **at least 6 metrics** like:
+
+* DAU / WAU
+* Retention (D1/D7)
+* Crash/Error rate
+* API latency
+* Conversion rate
+* Support tickets
+* Churn
+
+---
+
+### B) User Feedback
+
+* 20–50 entries
+* Mix of:
+
+  * Positive
+  * Neutral
+  * Negative
+* Include:
+
+  * repeated issues
+  * a few outliers
+
+---
+
+### C) Release Notes
+
+* Feature description
+* Known issues
+
+---
+
+# ⚙️ 3. Tool Usage (MANDATORY 🔥)
+
+You MUST include:
+
+* At least **2 tools/functions**
+* Agents must **call them programmatically**
+
+Examples:
+
+* Metric analysis
+* Sentiment analysis
+* Anomaly detection
+
+👉 If tools are missing → **major deduction**
+
+---
+
+# 🔁 4. Multi-Agent Orchestration
+
+They expect:
+
+* Clear **interaction flow**
+* Agents **don’t work in isolation**
+* Coordinator combines everything
+
+👉 Bonus if:
+
+* You show **step-by-step execution flow**
+
+---
+
+# 📦 5. Final Structured Output (MOST IMPORTANT)
+
+You MUST output **JSON or YAML** with:
+
+### Required fields:
+
+* Decision (Proceed / Pause / Roll Back)
+* Rationale (with metrics + feedback references)
+* Risk Register (risks + mitigation)
+* Action Plan (24–48 hours, with owners)
+* Communication Plan (internal + external)
+* Confidence Score
+
+👉 This is the **main evaluation output**
+
+---
+
+# 🔍 6. Traceability (REQUIRED)
+
+You must show:
+
+* Agent steps
+* Tool calls
+* Logs / execution trace
+
+👉 Even simple `print()` logs are enough
+
+---
+
+# 🛠️ 7. Implementation Rules
+
+* Preferred: Python
+* Any framework allowed (or custom)
+* No hardcoded API keys
+* Focus on:
+
+  * clarity
+  * correctness
+  * engineering quality
+
+---
+
+# 📤 8. Submission Requirements
+
+### ✅ GitHub Repo
+
+Must include:
+
+* Full working code
+* README:
+
+  * setup instructions
+  * how to run
+  * example command
+
+---
+
+### ✅ Demo Video
+
+Must show:
+
+* Running the system
+* Final JSON output
+
+❌ No explanation needed — just demo
+
+---
+
+# 🧠 What They’re ACTUALLY Testing
+
+They want to see if you can:
+
+* Design a **clean AI system**
+* Use **multi-agent reasoning**
+* Handle **data → decision flow**
+* Produce **structured, explainable output**
+
+---
+
+# 🚀 Final Checklist (Use This Before Submitting)
+
+✔ Multi-agent system (4+ agents + coordinator)
+✔ Mock dataset (metrics + feedback + release notes)
+✔ 2+ tools used by agents
+✔ Proper workflow
+✔ Final JSON output (all fields)
+✔ Logs / traceability
+✔ GitHub repo + README
+✔ Demo video
+
+---
+
+If you want next:
+👉 I can audit your code and tell you **“selected / rejected” chances**
+👉 Or give you a **perfect README + demo script** to boost selection 🚀
